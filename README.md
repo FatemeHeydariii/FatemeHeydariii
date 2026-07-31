@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Fateme 👋
 
-<!--
-**FatemeHeydariii/FatemeHeydariii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student  
+💻 Interested in Cyber Security, Software Development, and Web Technologies  
+🐍 Currently learning Python and building programming projects  
+🌐 Exploring Web Development and secure technologies  
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- HTML & CSS (Learning)
+- JavaScript (Learning)
+- Git & GitHub (Basic)
+- Linux (Starting soon)
+- C++ (Academic Background) 
+- Java (Academic Background)
+- 
+## Projects
+
+Some of my projects include:
+- Python mini projects and programming challenges
+- Caesar Cipher Encryption Tool
+- Hangman Game
+- Coffee Machine Simulator
+
+## Currently Learning
+
+- Cyber Security fundamentals
+- Web Development (HTML, CSS, JavaScript)
+- Data Structures & Algorithms
+- Linux and networking concepts
+
+📫 Feel free to explore my repositories and follow my learning journey!

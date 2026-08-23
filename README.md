@@ -14,7 +14,7 @@
 - Linux (Starting soon)
 - C++ (Academic Background) 
 - Java (Academic Background)
-- 
+  
 ## Projects
 
 Some of my projects include:

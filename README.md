@@ -8,7 +8,7 @@
 ## Skills
 
 - Python
-- HTML & CSS (Learning)
+- HTML & CSS 
 - JavaScript (Learning)
 - Git & GitHub (Basic)
 - Linux (Starting soon)
